@@ -9,6 +9,7 @@ struct GovorunApp: App {
     var body: some Scene {
         WindowGroup {
             RootView()
+                .modifier(PermissionAlert())
                 .environmentObject(model)
                 .task(id: scenePhase) {
                     // Recognize what a lost connection or a killed keyboard left behind.

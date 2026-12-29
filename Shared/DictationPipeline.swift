@@ -31,7 +31,7 @@ enum DictationPipeline {
     }
 
     /// Short enough for the keyboard's button.
-    private static var audioNotAllowed: String { String(localized: "Разрешите отправку голоса в Говоруне") }
+    private static var audioNotAllowed: String { String(localized: "Откройте Говорун и разрешите голос") }
 
     /// Starts loading the local model in the background so it is ready when recording stops.
     static func warmUp(_ settings: DictationSettings) {
