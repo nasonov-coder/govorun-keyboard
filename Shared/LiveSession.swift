@@ -240,7 +240,7 @@ final class AppleSession: LiveSession {
     ) async throws -> String {
         let module = try await transcriber(language)
         guard await AssetInventory.status(forModules: [module]) == .installed else {
-            throw RemoteError(message: String(localized: "Язык для движка Apple не скачан. Откройте Golos → Распознавание"))
+            throw RemoteError(message: String(localized: "Язык для движка Apple не скачан. Откройте Говорун → Распознавание"))
         }
         guard
             let format = await SpeechAnalyzer.bestAvailableAudioFormat(

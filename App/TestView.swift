@@ -31,7 +31,7 @@ struct TestView: View {
             }
 
             Section {
-                TextField("Переключитесь на Golos и диктуйте сюда", text: $scratch, axis: .vertical)
+                TextField("Переключитесь на Говорун и диктуйте сюда", text: $scratch, axis: .vertical)
                     .lineLimit(3...10)
                 if !scratch.isEmpty {
                     Button("Очистить") { scratch = "" }
@@ -39,7 +39,7 @@ struct TestView: View {
             } header: {
                 Text("Клавиатура")
             } footer: {
-                Text("Удерживайте глобус на системной клавиатуре и выберите Golos.")
+                Text("Удерживайте глобус на системной клавиатуре и выберите Говорун.")
             }
         }
         .navigationTitle("Проверка")

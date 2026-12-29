@@ -572,7 +572,7 @@ final class KeyboardViewController: UIInputViewController {
                     self?.lastInsertedCount = inserted
                     self?.lastReplacedText = isPlaced ? field.selected : ""
                     if !isPlaced, result.text != raw {
-                        result.warning = String(localized: "Текст в поле изменился. Чистый вариант в истории Golos")
+                        result.warning = String(localized: "Текст в поле изменился. Чистый вариант в истории Говоруна")
                         message = String(localized: "Чистый текст в истории")
                     }
                     if let recordingID {

@@ -4,28 +4,28 @@
 
 **Beta app description**
 
-Golos is a keyboard just for dictation. Tap the button, speak, and the text appears in the field of any app.
+Govorun is a keyboard just for dictation. Tap the button, speak, and the text appears in the field of any app.
 Speech is recognized by Apple's engine on the device, by a model you download, or by a cloud service with your own key.
 
-Golos: клавиатура только для диктовки. Нажмите кнопку и говорите, текст появится в поле любого приложения.
+Говорун: клавиатура только для диктовки. Нажмите кнопку и говорите, текст появится в поле любого приложения.
 Речь распознаёт движок Apple на устройстве, скачанная модель или облачный сервис по вашему ключу.
 
 **What to test**
 
-Open Golos and follow Setup. Then try dictating in the apps you use every day: messengers, notes, mail.
+Open Govorun and follow Setup. Then try dictating in the apps you use every day: messengers, notes, mail.
 Tell us where the text is wrong, late or missing.
 
-**Privacy policy URL**: https://github.com/nasonov-coder/golos-keyboard/blob/main/PRIVACY.md
+**Privacy policy URL**: https://github.com/nasonov-coder/govorun-keyboard/blob/main/PRIVACY.md
 
 **Sign-in required**: no
 
 **Review notes**
 
-Golos is a keyboard extension with a companion app. No account or API key is needed to test it.
+Govorun is a keyboard extension with a companion app. No account or API key is needed to test it.
 
-1. Open Golos → Setup. Tap Allow microphone, then Download language.
-2. Settings → General → Keyboard → Keyboards → Add New Keyboard → Golos. Tap Golos in the list and turn on Allow Full Access.
-3. Open Golos → Test, tap the text field, hold the globe key and choose Golos.
+1. Open Govorun → Setup. Tap Allow microphone, then Download language.
+2. Settings → General → Keyboard → Keyboards → Add New Keyboard → Govorun. Tap Govorun in the list and turn on Allow Full Access.
+3. Open Govorun → Test, tap the text field, hold the globe key and choose Govorun.
 4. Tap Dictate, speak, tap again. The text appears in the field.
 
 With the default settings speech is recognized on the device by Apple's SpeechAnalyzer. Full Access is needed for the

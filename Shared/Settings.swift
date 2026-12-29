@@ -208,7 +208,7 @@ struct Provider: Codable, Identifiable, Hashable {
     }
 }
 
-/// What the user lets Golos send to a server.
+/// What the user lets Govorun send to a server.
 enum SentData: String { case audio, text }
 
 struct DictationSettings: Codable, Equatable {

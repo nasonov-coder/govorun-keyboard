@@ -8,7 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		1A1B5C5925C6B3FC47B1E1EA /* SpeechModels in Frameworks */ = {isa = PBXBuildFile; productRef = FCF5F94C0ADB5CFD4EBEE051 /* SpeechModels */; };
-		26F85935CBCE1258B2957E90 /* GolosKeyboard.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = CDF8B81E2D545008C3EB07C4 /* GolosKeyboard.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		26F85935CBCE1258B2957E90 /* GovorunKeyboard.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = CDF8B81E2D545008C3EB07C4 /* GovorunKeyboard.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		8A5D9811A87F8D507238BD57 /* SpeechModels in Frameworks */ = {isa = PBXBuildFile; productRef = 9F24968D07A35476A1B3C851 /* SpeechModels */; };
 /* End PBXBuildFile section */
 
@@ -18,7 +18,7 @@
 			containerPortal = C54B08BA1A68DF697836524D /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = C50B4D4434D6F257CE529F93;
-			remoteInfo = GolosKeyboard;
+			remoteInfo = GovorunKeyboard;
 		};
 /* End PBXContainerItemProxy section */
 
@@ -29,7 +29,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				26F85935CBCE1258B2957E90 /* GolosKeyboard.appex in Embed Foundation Extensions */,
+				26F85935CBCE1258B2957E90 /* GovorunKeyboard.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -37,8 +37,8 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		4BC84F186B8A6E4123474F8F /* Golos.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Golos.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		CDF8B81E2D545008C3EB07C4 /* GolosKeyboard.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = GolosKeyboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		4BC84F186B8A6E4123474F8F /* Govorun.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Govorun.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CDF8B81E2D545008C3EB07C4 /* GovorunKeyboard.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = GovorunKeyboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		D612B1DF32728608D00130ED /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -82,8 +82,8 @@
 		F02E90D39C15C067B2E04F2B /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				4BC84F186B8A6E4123474F8F /* Golos.app */,
-				CDF8B81E2D545008C3EB07C4 /* GolosKeyboard.appex */,
+				4BC84F186B8A6E4123474F8F /* Govorun.app */,
+				CDF8B81E2D545008C3EB07C4 /* GovorunKeyboard.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -99,9 +99,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		6F4F69FB22A9FB9CFD917185 /* Golos */ = {
+		6F4F69FB22A9FB9CFD917185 /* Govorun */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = D574C20F03E4506022E6522E /* Build configuration list for PBXNativeTarget "Golos" */;
+			buildConfigurationList = D574C20F03E4506022E6522E /* Build configuration list for PBXNativeTarget "Govorun" */;
 			buildPhases = (
 				905150700C8EC2C0E8882A33 /* Sources */,
 				9114367B9A76D138145ACC4C /* Resources */,
@@ -117,17 +117,17 @@
 				CE5CEC0FD051E673C6F8C7C1 /* App */,
 				E2548AC397A86B39A98F41DF /* Shared */,
 			);
-			name = Golos;
+			name = Govorun;
 			packageProductDependencies = (
 				9F24968D07A35476A1B3C851 /* SpeechModels */,
 			);
-			productName = Golos;
-			productReference = 4BC84F186B8A6E4123474F8F /* Golos.app */;
+			productName = Govorun;
+			productReference = 4BC84F186B8A6E4123474F8F /* Govorun.app */;
 			productType = "com.apple.product-type.application";
 		};
-		C50B4D4434D6F257CE529F93 /* GolosKeyboard */ = {
+		C50B4D4434D6F257CE529F93 /* GovorunKeyboard */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 44870659E407527354C62318 /* Build configuration list for PBXNativeTarget "GolosKeyboard" */;
+			buildConfigurationList = 44870659E407527354C62318 /* Build configuration list for PBXNativeTarget "GovorunKeyboard" */;
 			buildPhases = (
 				C93296376F9750D3BF768F25 /* Sources */,
 				C10000000000000000000001 /* Resources */,
@@ -141,12 +141,12 @@
 				F5358979EC86DC59EA8CAE0D /* Keyboard */,
 				E2548AC397A86B39A98F41DF /* Shared */,
 			);
-			name = GolosKeyboard;
+			name = GovorunKeyboard;
 			packageProductDependencies = (
 				FCF5F94C0ADB5CFD4EBEE051 /* SpeechModels */,
 			);
-			productName = GolosKeyboard;
-			productReference = CDF8B81E2D545008C3EB07C4 /* GolosKeyboard.appex */;
+			productName = GovorunKeyboard;
+			productReference = CDF8B81E2D545008C3EB07C4 /* GovorunKeyboard.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
@@ -168,7 +168,7 @@
 					};
 				};
 			};
-			buildConfigurationList = E84A72C17B301440C303490E /* Build configuration list for PBXProject "Golos" */;
+			buildConfigurationList = E84A72C17B301440C303490E /* Build configuration list for PBXProject "Govorun" */;
 			developmentRegion = ru;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -186,8 +186,8 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				6F4F69FB22A9FB9CFD917185 /* Golos */,
-				C50B4D4434D6F257CE529F93 /* GolosKeyboard */,
+				6F4F69FB22A9FB9CFD917185 /* Govorun */,
+				C50B4D4434D6F257CE529F93 /* GovorunKeyboard */,
 			);
 		};
 /* End PBXProject section */
@@ -229,7 +229,7 @@
 /* Begin PBXTargetDependency section */
 		4608D1D412F80EAEB0A85A67 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = C50B4D4434D6F257CE529F93 /* GolosKeyboard */;
+			target = C50B4D4434D6F257CE529F93 /* GovorunKeyboard */;
 			targetProxy = 95C821B496DBA072DA5EB767 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -443,7 +443,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		44870659E407527354C62318 /* Build configuration list for PBXNativeTarget "GolosKeyboard" */ = {
+		44870659E407527354C62318 /* Build configuration list for PBXNativeTarget "GovorunKeyboard" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				9FDB8166C1D5820A987E950E /* Debug */,
@@ -452,7 +452,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		D574C20F03E4506022E6522E /* Build configuration list for PBXNativeTarget "Golos" */ = {
+		D574C20F03E4506022E6522E /* Build configuration list for PBXNativeTarget "Govorun" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				B8448D9431BD336145643EEB /* Debug */,
@@ -461,7 +461,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		E84A72C17B301440C303490E /* Build configuration list for PBXProject "Golos" */ = {
+		E84A72C17B301440C303490E /* Build configuration list for PBXProject "Govorun" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				40E8723E13E6CE2A7C2DE476 /* Debug */,

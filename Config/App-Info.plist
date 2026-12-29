@@ -3,11 +3,11 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleDisplayName</key>
-	<string>Golos</string>
+	<string>Govorun</string>
 	<key>AppGroupID</key>
 	<string>$(APP_GROUP_ID)</string>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>Golos записывает голос, чтобы превратить его в текст. Запись обрабатывается на устройстве или на сервере, который вы выбрали.</string>
+	<string>Говорун записывает голос, чтобы превратить его в текст. Запись обрабатывается на устройстве или на сервере, который вы выбрали.</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
 	<key>UILaunchScreen</key>
@@ -31,6 +31,6 @@
 		<true/>
 	</dict>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>Golos обращается к серверу распознавания в вашей сети, если вы его указали.</string>
+	<string>Говорун обращается к серверу распознавания в вашей сети, если вы его указали.</string>
 </dict>
 </plist>

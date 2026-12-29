@@ -2,7 +2,7 @@
 import PackageDescription
 
 // FluidAudio without its default traits. They add speech synthesis, speaker recognition and text
-// normalization, none of which Golos uses, and the synthesis brings data files under GPL-3.0,
+// normalization, none of which Govorun uses, and the synthesis brings data files under GPL-3.0,
 // which must not get into the app. Xcode cannot turn traits off by itself, hence this package.
 let package = Package(
     name: "SpeechModels",

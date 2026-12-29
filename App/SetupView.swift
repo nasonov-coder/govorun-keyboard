@@ -23,15 +23,15 @@ struct SetupView: View {
                     Label("Доступ разрешён", systemImage: "checkmark.circle.fill").foregroundStyle(.green)
                 } else {
                     Button("Разрешить микрофон") { Task { await model.requestMic() } }
-                    Text("Если запрос не появляется, включите микрофон для Golos в Настройках.")
+                    Text("Если запрос не появляется, включите микрофон для Говоруна в Настройках.")
                         .font(.footnote).foregroundStyle(.secondary)
                 }
             }
 
             Section {
-                Text("Настройки → Основные → Клавиатура → Клавиатуры → Новые клавиатуры → Golos.")
-                Text("Затем нажмите Golos в списке клавиатур и включите «Разрешить полный доступ».")
-                Button("Открыть настройки Golos") {
+                Text("Настройки → Основные → Клавиатура → Клавиатуры → Новые клавиатуры → Говорун.")
+                Text("Затем нажмите «Говорун» в списке клавиатур и включите «Разрешить полный доступ».")
+                Button("Открыть настройки Говоруна") {
                     if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
                 }
             } header: {

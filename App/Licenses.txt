@@ -1,4 +1,4 @@
-GOLOS
+GOVORUN
 
 MIT License
 

@@ -51,7 +51,7 @@ struct RootView: View {
                     }
                 }
             }
-            .navigationTitle("Golos")
+            .navigationTitle("Говорун")
         } detail: {
             NavigationStack {
                 detail(for: selection ?? .setup)

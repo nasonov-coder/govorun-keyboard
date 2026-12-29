@@ -55,7 +55,7 @@ struct DeveloperView: View {
             }
 
             Section {
-                TextField("Переключитесь на Golos и посмотрите на размеры", text: $scratch, axis: .vertical)
+                TextField("Переключитесь на Говорун и посмотрите на размеры", text: $scratch, axis: .vertical)
             } header: {
                 Text("Проверка")
             } footer: {

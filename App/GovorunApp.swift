@@ -2,7 +2,7 @@ import AVFoundation
 import SwiftUI
 
 @main
-struct GolosApp: App {
+struct GovorunApp: App {
     @StateObject private var model = AppModel()
     @Environment(\.scenePhase) private var scenePhase
 

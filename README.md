@@ -1,11 +1,11 @@
-# Golos: a keyboard just for dictation
+# Govorun: a keyboard just for dictation
 
 [Русская версия](README.ru.md) · [Privacy policy](PRIVACY.md)
 
 An iPhone and iPad keyboard with no letters: a big dictation button and one row of keys you can set up yourself.
 It records right in the keyboard, without a jump to another app.
 
-<img src="docs/keyboard.png" width="300" alt="The Golos keyboard: a dictation button above a row of keys">
+<img src="docs/keyboard.png" width="300" alt="The Govorun keyboard: a dictation button above a row of keys">
 
 Speech is recognized by an engine of your choice:
 
@@ -24,14 +24,14 @@ You need Xcode 26 or later and an Apple developer account.
 
 1. Copy `Config/Local.example.xcconfig` to `Config/Local.xcconfig` and fill in your bundle id prefix and Team ID.
    Git ignores this file. The keyboard's id and the App Group derive from the prefix.
-2. Open `Golos.xcodeproj` and run the `Golos` scheme. The first time, Xcode downloads FluidAudio.
+2. Open `Govorun.xcodeproj` and run the `Govorun` scheme. The first time, Xcode downloads FluidAudio.
 
 New files in `App`, `Keyboard` and `Shared` join the project by themselves.
 
 ## Set up on the phone
 
-1. Golos → **Setup** → allow the microphone.
-2. Settings → General → Keyboard → Keyboards → Add New Keyboard → Golos, then turn on Allow Full Access.
+1. Govorun → **Setup** → allow the microphone.
+2. Settings → General → Keyboard → Keyboards → Add New Keyboard → Govorun, then turn on Allow Full Access.
    Without it iOS gives the keyboard no microphone and no network, so it only types digits and signs.
 3. Download the language for Apple's engine on the same **Setup** screen, or pick another engine in **Recognition**.
 4. For the cloud: add a key in **Providers**, choose the provider in **Recognition** and allow sending your voice to it.
@@ -101,7 +101,7 @@ Keyboard/   the keyboard extension (UIKit)
   WebAudioCapture.swift     records the microphone through a hidden WKWebView
   LiveTextWriter.swift      the draft in the text field
 App/        the app with the settings (SwiftUI)
-Packages/SpeechModels       FluidAudio with the parts Golos does not need turned off
+Packages/SpeechModels       FluidAudio with the parts Govorun does not need turned off
 ```
 
 A short tap on the button starts dictation and the next one stops it; or hold it and let go. The sound goes straight
@@ -111,7 +111,7 @@ to a file, so a lost connection does not lose it: the keyboard and the app try a
 
 - **Recording in a keyboard is not an official feature.** iOS gives keyboards no microphone API, so the sound comes
   from WebKit (`getUserMedia` in a hidden `WKWebView`). An iOS update may break this.
-- **Memory.** iOS limits the memory of keyboards. If it closes Golos during dictation with a model on the device,
+- **Memory.** iOS limits the memory of keyboards. If it closes Govorun during dictation with a model on the device,
   try Parakeet Redux, the lightest one.
 
 ## License

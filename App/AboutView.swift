@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct AboutView: View {
-    private static let repository = "https://github.com/nasonov-coder/golos-keyboard"
+    private static let repository = "https://github.com/nasonov-coder/govorun-keyboard"
 
     private var version: String {
         let info = Bundle.main.infoDictionary
@@ -11,7 +11,7 @@ struct AboutView: View {
     var body: some View {
         Form {
             Section {
-                Text("Разработчик Golos не получает ваш голос, тексты и ключи. Записи и история хранятся на устройстве.")
+                Text("Разработчик Говоруна не получает ваш голос, тексты и ключи. Записи и история хранятся на устройстве.")
                 Text("С движком Apple и скачанными моделями голос не покидает устройство.")
                 Text("С облаком голос уходит на сервер, который вы выбрали и которому разрешили отправку. Клинап отправляет туда же или другому выбранному серверу распознанный текст и те части поля, которые вы включили.")
                 Link("Политика конфиденциальности", destination: URL(string: Self.repository + "/blob/main/PRIVACY.md")!)

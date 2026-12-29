@@ -1,7 +1,7 @@
 import CoreGraphics
 import Foundation
 
-/// The system keyboard's sizes for the space we get, so that Golos reads as its continuation.
+/// The system keyboard's sizes for the space we get, so that Govorun reads as its continuation.
 /// Measured on iPhone Duo with iOS 27 in every position. The user can override them, see `KeyLayout`.
 struct KeyMetrics: Equatable {
     /// From the edge of our view, which the system insets by about 7 pt, to the first key.

@@ -97,29 +97,6 @@
         }
       }
     },
-    "Golos" : {
-      "shouldTranslate" : false
-    },
-    "Golos отправит этому сервису записи ваших диктовок, чтобы получить текст. Сервис обрабатывает их ИИ-моделью по своим правилам. Без разрешения облачное распознавание не работает. Отозвать его можно здесь же." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Golos will send recordings of your dictations to this service to get the text. The service processes them with an AI model under its own terms. Cloud recognition does not work without this permission. You can take it back here."
-          }
-        }
-      }
-    },
-    "Golos отправит этому сервису распознанный текст и те части поля, которые вы включили ниже: в них может быть и чужая переписка. Сервис обрабатывает их ИИ-моделью по своим правилам. Без разрешения клинап не работает. Отозвать его можно здесь же." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Golos will send this service the recognized text and the parts of the field you turn on below, which may include what other people wrote. The service processes them with an AI model under its own terms. Cleanup does not work without this permission. You can take it back here."
-          }
-        }
-      }
-    },
     "Groq" : {
       "shouldTranslate" : false
     },
@@ -419,22 +396,22 @@
         }
       }
     },
-    "Выберите модель в Golos" : {
+    "Выберите модель в Говоруне" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choose a model in Golos"
+            "value" : "Choose a model in Govorun"
           }
         }
       }
     },
-    "Выберите провайдера в Golos" : {
+    "Выберите провайдера в Говоруне" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choose a provider in Golos"
+            "value" : "Choose a provider in Govorun"
           }
         }
       }
@@ -465,6 +442,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Speak…"
+          }
+        }
+      }
+    },
+    "Говорун" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Govorun"
+          }
+        }
+      }
+    },
+    "Говорун отправит этому сервису записи ваших диктовок, чтобы получить текст. Сервис обрабатывает их ИИ-моделью по своим правилам. Без разрешения облачное распознавание не работает. Отозвать его можно здесь же." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Govorun will send recordings of your dictations to this service to get the text. The service processes them with an AI model under its own terms. Cloud recognition does not work without this permission. You can take it back here."
+          }
+        }
+      }
+    },
+    "Говорун отправит этому сервису распознанный текст и те части поля, которые вы включили ниже: в них может быть и чужая переписка. Сервис обрабатывает их ИИ-моделью по своим правилам. Без разрешения клинап не работает. Отозвать его можно здесь же." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Govorun will send this service the recognized text and the parts of the field you turn on below, which may include what other people wrote. The service processes them with an AI model under its own terms. Cleanup does not work without this permission. You can take it back here."
           }
         }
       }
@@ -609,12 +616,12 @@
         }
       }
     },
-    "Если запрос не появляется, включите микрофон для Golos в Настройках." : {
+    "Если запрос не появляется, включите микрофон для Говоруна в Настройках." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "If no prompt appears, turn on the microphone for Golos in Settings."
+            "value" : "If no prompt appears, turn on the microphone for Govorun in Settings."
           }
         }
       }
@@ -699,12 +706,12 @@
         }
       }
     },
-    "Затем нажмите Golos в списке клавиатур и включите «Разрешить полный доступ»." : {
+    "Затем нажмите «Говорун» в списке клавиатур и включите «Разрешить полный доступ»." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Then tap Golos in the list of keyboards and turn on Allow Full Access."
+            "value" : "Then tap Govorun in the list of keyboards and turn on Allow Full Access."
           }
         }
       }
@@ -1059,12 +1066,12 @@
         }
       }
     },
-    "Модели скачиваются с Hugging Face в общую папку приложения и клавиатуры. Не закрывайте Golos, пока идёт загрузка: первая подготовка модели может занять несколько минут." : {
+    "Модели скачиваются с Hugging Face в общую папку приложения и клавиатуры. Не закрывайте Говорун, пока идёт загрузка: первая подготовка модели может занять несколько минут." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Models are downloaded from Hugging Face into a folder shared by the app and the keyboard. Keep Golos open while downloading; preparing a model for the first time can take a few minutes."
+            "value" : "Models are downloaded from Hugging Face into a folder shared by the app and the keyboard. Keep Govorun open while downloading; preparing a model for the first time can take a few minutes."
           }
         }
       }
@@ -1079,12 +1086,12 @@
         }
       }
     },
-    "Модель «%@» не скачана. Откройте Golos → Модели" : {
+    "Модель «%@» не скачана. Откройте Говорун → Модели" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "“%@” is not downloaded. Open Golos → Local models"
+            "value" : "“%@” is not downloaded. Open Govorun → Local models"
           }
         }
       }
@@ -1139,12 +1146,12 @@
         }
       }
     },
-    "На втором месте глобус стоит там же, где у клавиатуры Apple: можно листать клавиатуры, не двигая палец. Если iOS показывает свой глобус под клавиатурой, в Golos его не будет." : {
+    "На втором месте глобус стоит там же, где у клавиатуры Apple: можно листать клавиатуры, не двигая палец. Если iOS показывает свой глобус под клавиатурой, в Говоруне его не будет." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In second place, the globe is where Apple's keyboard has it, so you can go through keyboards without moving your finger. If iOS shows its own globe below the keyboard, Golos does not add one."
+            "value" : "In second place, the globe is where Apple's keyboard has it, so you can go through keyboards without moving your finger. If iOS shows its own globe below the keyboard, Govorun does not add one."
           }
         }
       }
@@ -1169,12 +1176,12 @@
         }
       }
     },
-    "Настройки → Основные → Клавиатура → Клавиатуры → Новые клавиатуры → Golos." : {
+    "Настройки → Основные → Клавиатура → Клавиатуры → Новые клавиатуры → Говорун." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Settings → General → Keyboard → Keyboards → Add New Keyboard → Golos."
+            "value" : "Settings → General → Keyboard → Keyboards → Add New Keyboard → Govorun."
           }
         }
       }
@@ -1389,12 +1396,12 @@
         }
       }
     },
-    "Открыть настройки Golos" : {
+    "Открыть настройки Говоруна" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open Golos settings"
+            "value" : "Open Govorun settings"
           }
         }
       }
@@ -1519,22 +1526,22 @@
         }
       }
     },
-    "Переключитесь на Golos и диктуйте сюда" : {
+    "Переключитесь на Говорун и диктуйте сюда" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Switch to Golos and dictate here"
+            "value" : "Switch to Govorun and dictate here"
           }
         }
       }
     },
-    "Переключитесь на Golos и посмотрите на размеры" : {
+    "Переключитесь на Говорун и посмотрите на размеры" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Switch to Golos and see how the sizes look"
+            "value" : "Switch to Govorun and see how the sizes look"
           }
         }
       }
@@ -1789,12 +1796,12 @@
         }
       }
     },
-    "Разработчик Golos не получает ваш голос, тексты и ключи. Записи и история хранятся на устройстве." : {
+    "Разработчик Говоруна не получает ваш голос, тексты и ключи. Записи и история хранятся на устройстве." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The developer of Golos does not receive your voice, texts or keys. Recordings and history stay on the device."
+            "value" : "The developer of Govorun does not receive your voice, texts or keys. Recordings and history stay on the device."
           }
         }
       }
@@ -1809,12 +1816,12 @@
         }
       }
     },
-    "Разрешите отправку голоса в Golos" : {
+    "Разрешите отправку голоса в Говоруне" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Allow sending voice in Golos"
+            "value" : "Allow sending voice in Govorun"
           }
         }
       }
@@ -2179,12 +2186,12 @@
         }
       }
     },
-    "Текст в поле изменился. Чистый вариант в истории Golos" : {
+    "Текст в поле изменился. Чистый вариант в истории Говоруна" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The field has changed. Cleaned text is in Golos history"
+            "value" : "The field has changed. Cleaned text is in Govorun history"
           }
         }
       }
@@ -2309,12 +2316,12 @@
         }
       }
     },
-    "Удерживайте глобус на системной клавиатуре и выберите Golos." : {
+    "Удерживайте глобус на системной клавиатуре и выберите Говорун." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hold the globe key on the system keyboard and choose Golos."
+            "value" : "Hold the globe key on the system keyboard and choose Govorun."
           }
         }
       }
@@ -2449,12 +2456,12 @@
         }
       }
     },
-    "Язык для движка Apple не скачан. Откройте Golos → Распознавание" : {
+    "Язык для движка Apple не скачан. Откройте Говорун → Распознавание" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The language for Apple's engine is not downloaded. Open Golos → Recognition"
+            "value" : "The language for Apple's engine is not downloaded. Open Govorun → Recognition"
           }
         }
       }

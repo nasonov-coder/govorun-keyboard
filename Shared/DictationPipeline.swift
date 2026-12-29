@@ -15,13 +15,13 @@ enum DictationPipeline {
             break  // The language check is asynchronous; the session reports it.
         case .local:
             guard let model = LocalModelCatalog.model(id: settings.localModelID) else {
-                return String(localized: "Выберите модель в Golos")
+                return String(localized: "Выберите модель в Говоруне")
             }
             guard LocalEngine.directory(for: model, settings: settings) != nil else {
                 return String(localized: "Модель не скачана")
             }
         case .cloud:
-            guard let provider = settings.transcriptionProvider else { return String(localized: "Выберите провайдера в Golos") }
+            guard let provider = settings.transcriptionProvider else { return String(localized: "Выберите провайдера в Говоруне") }
             guard provider.credential != nil else {
                 return String(localized: "Нет API-ключа")
             }
@@ -31,7 +31,7 @@ enum DictationPipeline {
     }
 
     /// Short enough for the keyboard's button.
-    private static var audioNotAllowed: String { String(localized: "Разрешите отправку голоса в Golos") }
+    private static var audioNotAllowed: String { String(localized: "Разрешите отправку голоса в Говоруне") }
 
     /// Starts loading the local model in the background so it is ready when recording stops.
     static func warmUp(_ settings: DictationSettings) {

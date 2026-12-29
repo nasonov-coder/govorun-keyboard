@@ -48,7 +48,7 @@ enum LocalEngineError: LocalizedError {
     var errorDescription: String? {
         switch self {
         case .noSharedContainer: return String(localized: "Нет доступа к общей папке приложения (App Group или «Полный доступ»)")
-        case .notDownloaded(let title): return String(localized: "Модель «\(title)» не скачана. Откройте Golos → Модели")
+        case .notDownloaded(let title): return String(localized: "Модель «\(title)» не скачана. Откройте Говорун → Модели")
         case .notLoaded: return String(localized: "Модель не загружена")
         }
     }
