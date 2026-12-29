@@ -1,0 +1,2544 @@
+{
+  "sourceLanguage" : "ru",
+  "strings" : {
+    "%@ → %@: нужно число в пределах %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ → %2$@: нужно число в пределах %3$@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ → %2$@: needs a number within %3$@"
+          }
+        }
+      }
+    },
+    "(пусто)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "(empty)"
+          }
+        }
+      }
+    },
+    "1. Микрофон" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1. Microphone"
+          }
+        }
+      }
+    },
+    "2. Клавиатура" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2. Keyboard"
+          }
+        }
+      }
+    },
+    "25 европейских языков, включая русский. Базовая модель NVIDIA." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "25 European languages, including Russian. NVIDIA's base model."
+          }
+        }
+      }
+    },
+    "25 европейских языков, включая русский. Самая точная из Parakeet." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "25 European languages, including Russian. The most accurate Parakeet."
+          }
+        }
+      }
+    },
+    "3. Язык распознавания" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3. Recognition language"
+          }
+        }
+      }
+    },
+    "API-ключ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API key"
+          }
+        }
+      }
+    },
+    "App Group не настроен. Проверьте подпись и группу в Signing & Capabilities у обоих таргетов." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The App Group is not set up. Check signing and the group in Signing & Capabilities for both targets."
+          }
+        }
+      }
+    },
+    "Golos" : {
+      "shouldTranslate" : false
+    },
+    "Golos отправит этому сервису записи ваших диктовок, чтобы получить текст. Сервис обрабатывает их ИИ-моделью по своим правилам. Без разрешения облачное распознавание не работает. Отозвать его можно здесь же." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Golos will send recordings of your dictations to this service to get the text. The service processes them with an AI model under its own terms. Cloud recognition does not work without this permission. You can take it back here."
+          }
+        }
+      }
+    },
+    "Golos отправит этому сервису распознанный текст и те части поля, которые вы включили ниже: в них может быть и чужая переписка. Сервис обрабатывает их ИИ-моделью по своим правилам. Без разрешения клинап не работает. Отозвать его можно здесь же." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Golos will send this service the recognized text and the parts of the field you turn on below, which may include what other people wrote. The service processes them with an AI model under its own terms. Cleanup does not work without this permission. You can take it back here."
+          }
+        }
+      }
+    },
+    "Groq" : {
+      "shouldTranslate" : false
+    },
+    "OpenAI" : {
+      "shouldTranslate" : false
+    },
+    "OpenRouter" : {
+      "shouldTranslate" : false
+    },
+    "iPhone Duo, согнутый как ноутбук" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone Duo half-folded like a laptop"
+          }
+        }
+      }
+    },
+    "iPhone вертикально, сложенный iPhone Duo" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone upright, folded iPhone Duo"
+          }
+        }
+      }
+    },
+    "iPhone горизонтально" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone sideways"
+          }
+        }
+      }
+    },
+    "«%@» не вернул список моделей" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@” did not return a model list"
+          }
+        }
+      }
+    },
+    "Авто (русский и английский)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auto (Russian and English)"
+          }
+        }
+      }
+    },
+    "Английский" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "English"
+          }
+        }
+      }
+    },
+    "Базовый адрес" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Base URL"
+          }
+        }
+      }
+    },
+    "Без ключа" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No key"
+          }
+        }
+      }
+    },
+    "Без названия" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Untitled"
+          }
+        }
+      }
+    },
+    "Без ряда клавиатура состоит из одной кнопки диктовки." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Without the row, the keyboard is just the dictation button."
+          }
+        }
+      }
+    },
+    "Буфер обмена пуст" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The clipboard is empty"
+          }
+        }
+      }
+    },
+    "В одну строку помещаются не все кнопки: первыми исчезают текстовые, последними — «Удалить», «Ввод» и «Пробел»." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "One line cannot hold every key: text keys go first; Delete, Return and Space go last."
+          }
+        }
+      }
+    },
+    "В ответе «%@» нет поля text" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The response from “%@” has no text field"
+          }
+        }
+      }
+    },
+    "В ответе «%@» нет текста" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The response from “%@” has no text"
+          }
+        }
+      }
+    },
+    "В тексте только размеры: ключей и личных данных в нём нет, им можно делиться." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The text holds only sizes, no keys or personal data, so it is safe to share."
+          }
+        }
+      }
+    },
+    "Ввод" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Return"
+          }
+        }
+      }
+    },
+    "Вернуть стандартную инструкцию" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restore default instructions"
+          }
+        }
+      }
+    },
+    "Вернуть стандартные размеры" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restore Standard Sizes"
+          }
+        }
+      }
+    },
+    "Вернуть стандартный ряд" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restore default row"
+          }
+        }
+      }
+    },
+    "Версия" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version"
+          }
+        }
+      }
+    },
+    "Виброотклик" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haptic feedback"
+          }
+        }
+      }
+    },
+    "Вид клавиатуры" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keyboard layout"
+          }
+        }
+      }
+    },
+    "Включаю микрофон…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starting microphone…"
+          }
+        }
+      }
+    },
+    "Вписать вручную" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter by hand"
+          }
+        }
+      }
+    },
+    "Все модели сервиса" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All models from this service"
+          }
+        }
+      }
+    },
+    "Все положения сразу" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Every position at once"
+          }
+        }
+      }
+    },
+    "Вставить из буфера" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste"
+          }
+        }
+      }
+    },
+    "Вставка" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Insertion"
+          }
+        }
+      }
+    },
+    "Вторая, как у Apple" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Second, like Apple's"
+          }
+        }
+      }
+    },
+    "Выберите модель в Golos" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a model in Golos"
+          }
+        }
+      }
+    },
+    "Выберите провайдера в Golos" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a provider in Golos"
+          }
+        }
+      }
+    },
+    "Выбрать" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select"
+          }
+        }
+      }
+    },
+    "Выделенный текст" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selected text"
+          }
+        }
+      }
+    },
+    "Говорите…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speak…"
+          }
+        }
+      }
+    },
+    "Готово за %@ с." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done in %@ s."
+          }
+        }
+      }
+    },
+    "Две строки" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Two lines"
+          }
+        }
+      }
+    },
+    "Движок" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Engine"
+          }
+        }
+      }
+    },
+    "Движок Apple не поддерживает этот язык на этом устройстве" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple's engine does not support this language on this device"
+          }
+        }
+      }
+    },
+    "Движок Apple не принял формат звука" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple's engine did not accept the audio format"
+          }
+        }
+      }
+    },
+    "Движок Apple работает с одним языком за раз. При языке «Авто» он распознаёт русский." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple's engine handles one language at a time. With “Auto” it recognizes Russian."
+          }
+        }
+      }
+    },
+    "Диктовать" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dictate"
+          }
+        }
+      }
+    },
+    "Для разработчика" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Developer"
+          }
+        }
+      }
+    },
+    "Для серверов, которым ключ не нужен." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For servers that need no key."
+          }
+        }
+      }
+    },
+    "До клинапа" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Before cleanup"
+          }
+        }
+      }
+    },
+    "Добавить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add"
+          }
+        }
+      }
+    },
+    "Добавить кнопку" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add key"
+          }
+        }
+      }
+    },
+    "Доступ разрешён" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Access granted"
+          }
+        }
+      }
+    },
+    "Других моделей нет" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No other models"
+          }
+        }
+      }
+    },
+    "Если запрос не появляется, включите микрофон для Golos в Настройках." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If no prompt appears, turn on the microphone for Golos in Settings."
+          }
+        }
+      }
+    },
+    "Ещё не распознано" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not recognized yet"
+          }
+        }
+      }
+    },
+    "Живое распознавание не ответило вовремя" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Live recognition timed out"
+          }
+        }
+      }
+    },
+    "Живое распознавание не сработало: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Live recognition failed: %@"
+          }
+        }
+      }
+    },
+    "Живое распознавание работает через Realtime API. Базовый адрес указывается вместе с версией, например https://api.openai.com/v1." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Live recognition uses the Realtime API. Include the version in the base URL, for example https://api.openai.com/v1."
+          }
+        }
+      }
+    },
+    "Живой текст" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Live text"
+          }
+        }
+      }
+    },
+    "Живой текст не сработал" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Live text failed"
+          }
+        }
+      }
+    },
+    "Загрузка %lld %%" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloading %lld%%"
+          }
+        }
+      }
+    },
+    "Записать в приложении" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Record in the app"
+          }
+        }
+      }
+    },
+    "Затем нажмите Golos в списке клавиатур и включите «Разрешить полный доступ»." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Then tap Golos in the list of keyboards and turn on Allow Full Access."
+          }
+        }
+      }
+    },
+    "Звук не покидает телефон. Модель загружается в память клавиатуры при первой диктовке." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Audio never leaves the phone. The model loads into the keyboard's memory at the first dictation."
+          }
+        }
+      }
+    },
+    "Звук отправляется выбранному провайдеру по вашему ключу." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Audio is sent to the selected provider with your key."
+          }
+        }
+      }
+    },
+    "Здесь появятся последние диктовки." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your recent dictations will appear here."
+          }
+        }
+      }
+    },
+    "Имя заголовка" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Header name"
+          }
+        }
+      }
+    },
+    "Имя параметра" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parameter name"
+          }
+        }
+      }
+    },
+    "Инструкция для модели" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instructions for the model"
+          }
+        }
+      }
+    },
+    "История" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "History"
+          }
+        }
+      }
+    },
+    "Исходный код и вопросы" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Source code and questions"
+          }
+        }
+      }
+    },
+    "Как выглядит" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preview"
+          }
+        }
+      }
+    },
+    "Как передавать ключ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send key as"
+          }
+        }
+      }
+    },
+    "Клавиатура" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keyboard"
+          }
+        }
+      }
+    },
+    "Клавиатура берёт новые размеры, когда открывается. Скройте её и откройте снова." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The keyboard picks up new sizes when it opens. Hide it and open it again."
+          }
+        }
+      }
+    },
+    "Клавиатура ещё не открывалась с полным доступом." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The keyboard has not been opened with Full Access yet."
+          }
+        }
+      }
+    },
+    "Клинап" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cleanup"
+          }
+        }
+      }
+    },
+    "Клинап выключен" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cleanup is off"
+          }
+        }
+      }
+    },
+    "Клинап не сработал" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cleanup failed"
+          }
+        }
+      }
+    },
+    "Клинап не сработал: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cleanup failed: %@"
+          }
+        }
+      }
+    },
+    "Клинап пропущен: нет провайдера с ключом" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cleanup skipped: no provider with a key"
+          }
+        }
+      }
+    },
+    "Клинап пропущен: разрешите отправку текста в разделе «Клинап»" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cleanup skipped: allow sending text in the Cleanup section"
+          }
+        }
+      }
+    },
+    "Клинап: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cleanup: %@"
+          }
+        }
+      }
+    },
+    "Ключ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Key"
+          }
+        }
+      }
+    },
+    "Ключ добавляется к адресу каждого запроса. Он хранится в связке ключей." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The key is added to the address of every request. It is stored in the keychain."
+          }
+        }
+      }
+    },
+    "Ключ уходит в этом заголовке как есть, без «Bearer». Он хранится в связке ключей." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The key goes into this header as is, without “Bearer”. It is stored in the keychain."
+          }
+        }
+      }
+    },
+    "Ключ хранится в связке ключей, общей для приложения и клавиатуры." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The key is stored in the keychain shared by the app and the keyboard."
+          }
+        }
+      }
+    },
+    "Кнопка смены клавиатуры" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next keyboard key"
+          }
+        }
+      }
+    },
+    "Кнопки: %lld из %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keys: %1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "Конфиденциальность" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privacy"
+          }
+        }
+      }
+    },
+    "Курсор влево" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cursor left"
+          }
+        }
+      }
+    },
+    "Курсор вправо" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cursor right"
+          }
+        }
+      }
+    },
+    "Лицензии" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Licenses"
+          }
+        }
+      }
+    },
+    "Локальная модель не выбрана" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No local model selected"
+          }
+        }
+      }
+    },
+    "Локальные модели" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Local models"
+          }
+        }
+      }
+    },
+    "Микрофон занят или недоступен" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The microphone is busy or unavailable"
+          }
+        }
+      }
+    },
+    "Микрофон недоступен" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Microphone unavailable"
+          }
+        }
+      }
+    },
+    "Модели" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Models"
+          }
+        }
+      }
+    },
+    "Модели скачиваются с Hugging Face в общую папку приложения и клавиатуры. Не закрывайте Golos, пока идёт загрузка: первая подготовка модели может занять несколько минут." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Models are downloaded from Hugging Face into a folder shared by the app and the keyboard. Keep Golos open while downloading; preparing a model for the first time can take a few minutes."
+          }
+        }
+      }
+    },
+    "Модель" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model"
+          }
+        }
+      }
+    },
+    "Модель «%@» не скачана. Откройте Golos → Модели" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@” is not downloaded. Open Golos → Local models"
+          }
+        }
+      }
+    },
+    "Модель для клинапа" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cleanup model"
+          }
+        }
+      }
+    },
+    "Модель живого распознавания" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Live recognition model"
+          }
+        }
+      }
+    },
+    "Модель не загружена" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The model is not loaded"
+          }
+        }
+      }
+    },
+    "Модель не скачана" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model not downloaded"
+          }
+        }
+      }
+    },
+    "Модель распознавания" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recognition model"
+          }
+        }
+      }
+    },
+    "На втором месте глобус стоит там же, где у клавиатуры Apple: можно листать клавиатуры, не двигая палец. Если iOS показывает свой глобус под клавиатурой, в Golos его не будет." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In second place, the globe is where Apple's keyboard has it, so you can go through keyboards without moving your finger. If iOS shows its own globe below the keyboard, Golos does not add one."
+          }
+        }
+      }
+    },
+    "Название" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name"
+          }
+        }
+      }
+    },
+    "Название модели" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model name"
+          }
+        }
+      }
+    },
+    "Настройки → Основные → Клавиатура → Клавиатуры → Новые клавиатуры → Golos." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings → General → Keyboard → Keyboards → Add New Keyboard → Golos."
+          }
+        }
+      }
+    },
+    "Не выбран" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "None"
+          }
+        }
+      }
+    },
+    "Не удалось начать запись: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not start recording: %@"
+          }
+        }
+      }
+    },
+    "Неверный адрес провайдера «%@»" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invalid address for “%@”"
+          }
+        }
+      }
+    },
+    "Нет API-ключа" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No API key"
+          }
+        }
+      }
+    },
+    "Нет API-ключа для «%@»" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No API key for “%@”"
+          }
+        }
+      }
+    },
+    "Нет API-ключа. Добавьте его в разделе «Провайдеры»." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No API key. Add one in Providers."
+          }
+        }
+      }
+    },
+    "Нет доступа к микрофону" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No microphone access"
+          }
+        }
+      }
+    },
+    "Нет доступа к общей папке приложения (App Group или «Полный доступ»)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No access to the app's shared folder (App Group or Full Access)"
+          }
+        }
+      }
+    },
+    "Нет связи, запись сохранена" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Offline, recording saved"
+          }
+        }
+      }
+    },
+    "Нет скачанных моделей. Откройте раздел «Локальные модели»." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No downloaded models. Open Local models."
+          }
+        }
+      }
+    },
+    "Нет такого положения: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No such position: %@"
+          }
+        }
+      }
+    },
+    "Нет такого размера: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No such size: %@"
+          }
+        }
+      }
+    },
+    "Нечего отменить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing to undo"
+          }
+        }
+      }
+    },
+    "Ничего не распознано" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing recognized"
+          }
+        }
+      }
+    },
+    "Нужен полный доступ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Needs Full Access"
+          }
+        }
+      }
+    },
+    "О приложении" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About"
+          }
+        }
+      }
+    },
+    "Облако" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloud"
+          }
+        }
+      }
+    },
+    "Одна строка" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "One line"
+          }
+        }
+      }
+    },
+    "Оставьте поле пустым, если сервис не умеет распознавать вживую." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leave the field empty if the service has no live recognition."
+          }
+        }
+      }
+    },
+    "Остановить и распознать" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop and transcribe"
+          }
+        }
+      }
+    },
+    "Открывалась" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last opened"
+          }
+        }
+      }
+    },
+    "Открыть настройки Golos" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Golos settings"
+          }
+        }
+      }
+    },
+    "Отменить последнюю диктовку" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Undo last dictation"
+          }
+        }
+      }
+    },
+    "Отправляет этот текст модели с вашей инструкцией, как после диктовки. Работает и при выключенном клинапе." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sends this text to the model with your instructions, as after a dictation. Works even when cleanup is off."
+          }
+        }
+      }
+    },
+    "Отправлять голос на %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send voice to %@"
+          }
+        }
+      }
+    },
+    "Отправлять текст на %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send text to %@"
+          }
+        }
+      }
+    },
+    "Отпустите — готово · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Release to finish · %@"
+          }
+        }
+      }
+    },
+    "Очистить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear"
+          }
+        }
+      }
+    },
+    "Ошибка %lld: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error %1$lld: %2$@"
+          }
+        }
+      }
+    },
+    "Ошибка живого распознавания" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Live recognition error"
+          }
+        }
+      }
+    },
+    "Ошибка, подробности в истории" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error, details in history"
+          }
+        }
+      }
+    },
+    "Ошибка: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error: %@"
+          }
+        }
+      }
+    },
+    "Параметр в адресе" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "URL parameter"
+          }
+        }
+      }
+    },
+    "Первая слева" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "First on the left"
+          }
+        }
+      }
+    },
+    "Переключитесь на Golos и диктуйте сюда" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch to Golos and dictate here"
+          }
+        }
+      }
+    },
+    "Переключитесь на Golos и посмотрите на размеры" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch to Golos and see how the sizes look"
+          }
+        }
+      }
+    },
+    "Подготовка…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preparing…"
+          }
+        }
+      }
+    },
+    "Подходит любой сервис с OpenAI-совместимым API: OpenAI, OpenRouter, Groq, свой сервер. Смахните строку влево, чтобы удалить." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Any service with an OpenAI-compatible API works: OpenAI, OpenRouter, Groq or your own server. Swipe left to delete."
+          }
+        }
+      }
+    },
+    "Подходят для диктовки" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Good for dictation"
+          }
+        }
+      }
+    },
+    "Поиск" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search"
+          }
+        }
+      }
+    },
+    "Показать все размеры" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show All Sizes"
+          }
+        }
+      }
+    },
+    "Показывать ряд кнопок" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show key row"
+          }
+        }
+      }
+    },
+    "Политика конфиденциальности" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privacy Policy"
+          }
+        }
+      }
+    },
+    "Полный доступ включён" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Full Access is on"
+          }
+        }
+      }
+    },
+    "Полный доступ выключен" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Full Access is off"
+          }
+        }
+      }
+    },
+    "Полный доступ нужен клавиатуре для микрофона, сети и общих настроек с приложением. Без него она печатает цифры и знаки, но не диктует." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The keyboard needs Full Access for the microphone, the network and the settings it shares with the app. Without it, it types digits and signs but does not dictate."
+          }
+        }
+      }
+    },
+    "Положения" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Positions"
+          }
+        }
+      }
+    },
+    "После «%@» нужны размеры в фигурных скобках" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@” must be followed by sizes in curly braces"
+          }
+        }
+      }
+    },
+    "Потоковая модель NVIDIA, около 40 языков с автоопределением. Тяжёлая, в клавиатуре экспериментально." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NVIDIA's streaming model, about 40 languages with auto-detection. Heavy; experimental in the keyboard."
+          }
+        }
+      }
+    },
+    "Пробел" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Space"
+          }
+        }
+      }
+    },
+    "Пробел перед текстом, когда нужен" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add a space before text when needed"
+          }
+        }
+      }
+    },
+    "Провайдер" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Provider"
+          }
+        }
+      }
+    },
+    "Провайдер не выбран" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No provider selected"
+          }
+        }
+      }
+    },
+    "Провайдер не выбран." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No provider selected."
+          }
+        }
+      }
+    },
+    "Провайдеры" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Providers"
+          }
+        }
+      }
+    },
+    "Проверить инструкцию" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try the instructions"
+          }
+        }
+      }
+    },
+    "Проверка" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Test"
+          }
+        }
+      }
+    },
+    "Проверяет выбранный движок и клинап без клавиатуры." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tests the selected engine and cleanup without the keyboard."
+          }
+        }
+      }
+    },
+    "Размеры в JSON, в пунктах. Впишите только то, что хотите изменить. Пока в тексте ошибка, действуют стандартные размеры." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sizes as JSON, in points. Write only what you want to change. While the text has an error, the standard sizes are used."
+          }
+        }
+      }
+    },
+    "Размеры клавиатуры" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keyboard sizes"
+          }
+        }
+      }
+    },
+    "Размеры применены" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sizes applied"
+          }
+        }
+      }
+    },
+    "Разработчик Golos не получает ваш голос, тексты и ключи. Записи и история хранятся на устройстве." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The developer of Golos does not receive your voice, texts or keys. Recordings and history stay on the device."
+          }
+        }
+      }
+    },
+    "Разрешение" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permission"
+          }
+        }
+      }
+    },
+    "Разрешите отправку голоса в Golos" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow sending voice in Golos"
+          }
+        }
+      }
+    },
+    "Разрешить микрофон" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow microphone"
+          }
+        }
+      }
+    },
+    "Раскрытый iPhone Duo вертикально, узкое окно на iPad" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unfolded iPhone Duo upright, narrow window on iPad"
+          }
+        }
+      }
+    },
+    "Раскрытый iPhone Duo горизонтально, iPad" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unfolded iPhone Duo sideways, iPad"
+          }
+        }
+      }
+    },
+    "Распознавание" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recognition"
+          }
+        }
+      }
+    },
+    "Распознавание отменено" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recognition canceled"
+          }
+        }
+      }
+    },
+    "Распознанный текст отправляется чат-модели провайдера: она правит пунктуацию и убирает оговорки. Добавляет секунду-две и работает только с сетью. Если клинап не сработал, вставится исходный текст." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The transcript goes to the provider's chat model, which fixes punctuation and removes slips. This adds a second or two and needs a network. If cleanup fails, the original text is inserted."
+          }
+        }
+      }
+    },
+    "Распознать ещё раз" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recognize again"
+          }
+        }
+      }
+    },
+    "Распознаю…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transcribing…"
+          }
+        }
+      }
+    },
+    "Распознаю… нажмите для отмены" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transcribing… tap to cancel"
+          }
+        }
+      }
+    },
+    "Распознаёт сам iPhone, как системная диктовка. Ключ не нужен." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your iPhone does the recognition, like system dictation. No key needed."
+          }
+        }
+      }
+    },
+    "Русский" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Russian"
+          }
+        }
+      }
+    },
+    "Ряд кнопок" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Key row"
+          }
+        }
+      }
+    },
+    "С движком Apple и скачанными моделями голос не покидает устройство." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "With the Apple engine and downloaded models, your voice never leaves the device."
+          }
+        }
+      }
+    },
+    "С облаком голос уходит на сервер, который вы выбрали и которому разрешили отправку. Клинап отправляет туда же или другому выбранному серверу распознанный текст и те части поля, которые вы включили." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "With the cloud, your voice goes to the server you chose and allowed. Cleanup sends the recognized text and the parts of the field you turned on to that server or to another one you choose."
+          }
+        }
+      }
+    },
+    "С этим текстом модель точнее пишет имена и встраивает диктовку в предложение. Он отправляется провайдеру клинапа вместе с диктовкой. Если текст выделен, диктовка встаёт вместо него." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This text helps the model spell names and fit the dictation into the sentence. It is sent to the cleanup provider along with the dictation. If text is selected, the dictation replaces it."
+          }
+        }
+      }
+    },
+    "Свой заголовок" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Custom header"
+          }
+        }
+      }
+    },
+    "Свой сервер" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Custom server"
+          }
+        }
+      }
+    },
+    "Свой текст" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Custom text"
+          }
+        }
+      }
+    },
+    "Связка ключей не приняла ключ. Он не сохранён." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The keychain refused the key. It is not saved."
+          }
+        }
+      }
+    },
+    "Сейчас стандартные размеры." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The standard sizes are in use."
+          }
+        }
+      }
+    },
+    "Сервер вернул не JSON" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The server did not return JSON"
+          }
+        }
+      }
+    },
+    "Сервис" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Service"
+          }
+        }
+      }
+    },
+    "Сжатая версия v3. Самая лёгкая — пробуйте её, если клавиатуре не хватает памяти." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A compressed v3. The lightest one; try it if the keyboard runs out of memory."
+          }
+        }
+      }
+    },
+    "Скачана" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloaded"
+          }
+        }
+      }
+    },
+    "Скачана, выбрана" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloaded, selected"
+          }
+        }
+      }
+    },
+    "Скачать" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download"
+          }
+        }
+      }
+    },
+    "Скачать язык" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download language"
+          }
+        }
+      }
+    },
+    "Скачиваю язык…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloading language…"
+          }
+        }
+      }
+    },
+    "Скопировано" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copied"
+          }
+        }
+      }
+    },
+    "Скопировать" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy"
+          }
+        }
+      }
+    },
+    "Скрыть клавиатуру" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hide keyboard"
+          }
+        }
+      }
+    },
+    "Следующая клавиатура" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next keyboard"
+          }
+        }
+      }
+    },
+    "Слишком коротко" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Too short"
+          }
+        }
+      }
+    },
+    "Сначала разрешите микрофон в разделе «Установка»." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow the microphone in Setup first."
+          }
+        }
+      }
+    },
+    "Состояние клавиатуры" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keyboard status"
+          }
+        }
+      }
+    },
+    "Стоп · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop · %@"
+          }
+        }
+      }
+    },
+    "Текст в поле изменился. Чистый вариант в истории Golos" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The field has changed. Cleaned text is in Golos history"
+          }
+        }
+      }
+    },
+    "Текст для проверки" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text to try"
+          }
+        }
+      }
+    },
+    "Текст до курсора" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text before the cursor"
+          }
+        }
+      }
+    },
+    "Текст после курсора" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text after the cursor"
+          }
+        }
+      }
+    },
+    "Текстовая кнопка вставляет любой текст: знак, слово, подпись или эмодзи." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A text key inserts any text: a character, a word, a signature or an emoji."
+          }
+        }
+      }
+    },
+    "Тот же, что для распознавания" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Same as for recognition"
+          }
+        }
+      }
+    },
+    "У «%@» не указано, как называется поле для ключа" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@” has no name for the field that carries the key"
+          }
+        }
+      }
+    },
+    "У провайдера «%@» не задана модель для клинапа" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@” has no cleanup model"
+          }
+        }
+      }
+    },
+    "У провайдера «%@» не задана модель распознавания" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@” has no recognition model"
+          }
+        }
+      }
+    },
+    "У этого провайдера нет API-ключа." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This provider has no API key."
+          }
+        }
+      }
+    },
+    "Удалить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete"
+          }
+        }
+      }
+    },
+    "Удалить символ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete character"
+          }
+        }
+      }
+    },
+    "Удалить слово" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete word"
+          }
+        }
+      }
+    },
+    "Удерживайте глобус на системной клавиатуре и выберите Golos." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold the globe key on the system keyboard and choose Golos."
+          }
+        }
+      }
+    },
+    "Установка" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setup"
+          }
+        }
+      }
+    },
+    "Уточняю… нажмите, чтобы оставить так" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Refining… tap to keep as is"
+          }
+        }
+      }
+    },
+    "Формат распознавания" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transcription format"
+          }
+        }
+      }
+    },
+    "Хранятся последние распознанные диктовки, не больше %lld. Нераспознанные записи не удаляются, пока вы не распознаете их или не удалите сами. Текст и голос лежат только на этом iPhone." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keeps your latest recognized dictations, up to %lld. Unrecognized recordings stay until you recognize or delete them. Text and audio are stored only on this iPhone."
+          }
+        }
+      }
+    },
+    "Черновик появляется в поле, пока вы говорите, а после остановки заменяется чистовым текстом." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A draft appears in the field while you speak and is replaced by the final text when you stop."
+          }
+        }
+      }
+    },
+    "Чистить текст после распознавания" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clean up text after recognition"
+          }
+        }
+      }
+    },
+    "Чистый текст в истории" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clean text is in history"
+          }
+        }
+      }
+    },
+    "Что вставлять" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text to insert"
+          }
+        }
+      }
+    },
+    "Что ещё передавать модели" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Also send to the model"
+          }
+        }
+      }
+    },
+    "Чтобы загрузить список, добавьте API-ключ." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add an API key to load the list."
+          }
+        }
+      }
+    },
+    "Это не JSON: проверьте скобки, кавычки и запятые" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This is not JSON: check the braces, quotes and commas"
+          }
+        }
+      }
+    },
+    "Язык" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Language"
+          }
+        }
+      }
+    },
+    "Язык диктовки" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dictation language"
+          }
+        }
+      }
+    },
+    "Язык для движка Apple не скачан. Откройте Golos → Распознавание" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The language for Apple's engine is not downloaded. Open Golos → Recognition"
+          }
+        }
+      }
+    },
+    "Язык скачан" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Language downloaded"
+          }
+        }
+      }
+    },
+    "не задана" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "not set"
+          }
+        }
+      }
+    },
+    "ну короче мы завтра едем на море ура возьми купальник и крем" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "so um we're going to the beach tomorrow yay bring a swimsuit and sunscreen"
+          }
+        }
+      }
+    },
+    "пустой ответ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "empty response"
+          }
+        }
+      }
+    },
+    "≈ 220 МБ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "≈ 220 MB"
+          }
+        }
+      }
+    },
+    "≈ 480 МБ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "≈ 480 MB"
+          }
+        }
+      }
+    },
+    "≈ 630 МБ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "≈ 630 MB"
+          }
+        }
+      }
+    },
+    "≈ 700 МБ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "≈ 700 MB"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,39 @@
+{
+  "sourceLanguage" : "ru",
+  "strings" : {
+    "NSMicrophoneUsageDescription" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Golos records your voice to turn it into text. The recording is processed on your device or by the service you choose."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Golos записывает голос, чтобы превратить его в текст. Запись обрабатывается на устройстве или на сервере, который вы выбрали."
+          }
+        }
+      }
+    },
+    "NSLocalNetworkUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Golos connects to a recognition server on your network if you set one up."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Golos обращается к серверу распознавания в вашей сети, если вы его указали."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

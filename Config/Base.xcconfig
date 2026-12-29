@@ -1,0 +1,8 @@
+// Your own values go to Config/Local.xcconfig, which git ignores; see Local.example.xcconfig.
+// The bundle id must be unique; the keyboard id and the App Group derive from it.
+BUNDLE_ID_PREFIX = com.example.golos
+DEVELOPMENT_TEAM =
+
+#include? "Local.xcconfig"
+
+APP_GROUP_ID = group.$(BUNDLE_ID_PREFIX)
